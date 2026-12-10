@@ -1,0 +1,44 @@
+{
+    "Logistic (Original)": {
+        "Accuracy": 0.9737,
+        "Log Loss": 0.0789,
+        "Brier Score": 0.0214,
+        "ROC-AUC": 0.9954,
+        "ECE": 0.0308
+    },
+    "Logistic (Sigmoid)": {
+        "Accuracy": 0.9561,
+        "Log Loss": 0.12,
+        "Brier Score": 0.0334,
+        "ROC-AUC": 0.9954,
+        "ECE": 0.0542
+    },
+    "Logistic (Isotonic)": {
+        "Accuracy": 0.9561,
+        "Log Loss": 0.4023,
+        "Brier Score": 0.0367,
+        "ROC-AUC": 0.9845,
+        "ECE": 0.0406
+    },
+    "Random Forest (Original)": {
+        "Accuracy": 0.9561,
+        "Log Loss": 0.1181,
+        "Brier Score": 0.0319,
+        "ROC-AUC": 0.9957,
+        "ECE": 0.062
+    },
+    "Random Forest (Sigmoid)": {
+        "Accuracy": 0.9561,
+        "Log Loss": 0.1135,
+        "Brier Score": 0.0303,
+        "ROC-AUC": 0.9957,
+        "ECE": 0.0365
+    },
+    "Random Forest (Isotonic)": {
+        "Accuracy": 0.9561,
+        "Log Loss": 0.109,
+        "Brier Score": 0.034,
+        "ROC-AUC": 0.9939,
+        "ECE": 0.0326
+    }
+}

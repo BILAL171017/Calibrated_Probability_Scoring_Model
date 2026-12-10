@@ -1,0 +1,85 @@
+
+CALIBRATED PROBABILITY SCORING MODEL
+====================================
+
+1. PROJECT OBJECTIVE
+
+Build machine learning models that produce reliable
+probability estimates instead of only hard labels.
+
+2. DATASET
+
+Dataset: Breast Cancer Wisconsin
+Total Samples: 569
+Features: 30
+Training Samples: 341
+Calibration Samples: 114
+Testing Samples: 114
+
+Positive Class: Malignant
+Negative Class: Benign
+
+3. MODELS IMPLEMENTED
+
+- Logistic Regression
+- Random Forest
+
+4. CALIBRATION TECHNIQUES
+
+- Platt Scaling (Sigmoid)
+- Isotonic Regression
+
+5. EVALUATION METRICS
+
+- Accuracy
+- Log Loss
+- Brier Score
+- ROC-AUC
+- Expected Calibration Error (ECE)
+
+6. BEST TEST RESULTS
+
+Logistic Regression (Original):
+Accuracy: 97.37%
+Log Loss: 0.0789
+Brier Score: 0.0214
+ROC-AUC: 0.9954
+ECE: 0.0308
+
+7. FINDINGS
+
+Logistic Regression without calibration achieved
+the strongest overall probability performance
+on the independent test set.
+
+Sigmoid calibration improved Random Forest's
+Brier Score and ECE.
+
+Isotonic calibration improved some Random Forest
+metrics but did not improve every metric.
+
+Calibration did not improve Logistic Regression
+on the independent test set.
+
+8. CONCLUSION
+
+The project demonstrates that probability
+calibration can improve the reliability of
+machine learning predictions.
+
+However, calibration does not guarantee improved
+performance for every model.
+
+Independent testing is essential to determine
+whether calibrated probabilities generalize
+to unseen data.
+
+9. REAL-WORLD APPLICATIONS
+
+- Healthcare risk estimation
+- Financial fraud detection
+- Customer churn prediction
+- Marketing response prediction
+
+Note: This project is educational and its predictions
+are not intended for clinical diagnosis.
